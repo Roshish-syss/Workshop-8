@@ -1,0 +1,23 @@
+﻿@page "/products"
+@using Workshop8.Components.Layout
+@using Workshop8.Models
+
+<h3>Products List</h3>
+
+<div class="products-container">
+    @foreach (var item in products)
+    {
+        <ProductCard Product="item" />
+    }
+</div>
+
+@code {
+    List<Product> products = new List<Product>
+    {
+        new Product { Id = 1, Name = "Bike", Price = 25000, LikesCount = 120, ImageUrl = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdXE55THweUtTDWHUza8xNbnbIYMMCjfMn2g&s" },
+        new Product { Id = 2, Name = "Road Bike", Price = 30000, LikesCount = 98, ImageUrl = "https://m.media-amazon.com/images/I/71BDgVPmPkL._AC_SL1500_.jpg" },
+        new Product { Id = 3, Name = "Electric car", Price = 45000, LikesCount = 150, ImageUrl = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw2dAVNmBhqVvNPAs7LJHnumSH3pHdoWP0bg&s" },
+        new Product { Id = 4, Name = "Super Bike", Price = 15000, LikesCount = 60, ImageUrl = "https://im.rediff.com/getahead/2018/jul/06ducati-panigale-v4.jpg?w=450&h=450" },
+        new Product { Id = 5, Name = "Super Car", Price = 55000, LikesCount = 200, ImageUrl = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcK8LuTRihbc5t5dlS6Lw6Q710u02oN80LJw&s" }
+    };
+}

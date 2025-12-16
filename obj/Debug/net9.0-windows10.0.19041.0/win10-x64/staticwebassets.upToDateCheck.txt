@@ -1,0 +1,8 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\index.html
+C:\Users\acer\OneDrive\Desktop\Workshop8\Workshop8\wwwroot\index.html
+C:\Users\acer\OneDrive\Desktop\Workshop8\Workshop8\wwwroot\css\bootstrap\bootstrap.min.css.map
+C:\Users\acer\OneDrive\Desktop\Workshop8\Workshop8\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Users\acer\OneDrive\Desktop\Workshop8\Workshop8\wwwroot\css\app.css
